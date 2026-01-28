@@ -45,10 +45,10 @@ public class Autobus extends Transporte {
     }
 
     public void setDescuento(double descuento) {
-        this.descuento = descuento;
+        this.descuento = descuenento;
     }
 
-
+//probinha
     // Metodo para mostrar la informmacion de esta clase
     @Override
     public void mostrarInformacion() {
@@ -60,3 +60,4 @@ public class Autobus extends Transporte {
         System.out.println("Costo final: " + costoFinal());
     }
 }
+
